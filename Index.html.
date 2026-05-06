@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Southport Plastering | Bespoke Period Property Specialists</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #c5a059;
+            --dark: #1a1a1a;
+            --light: #f9f9f9;
+            --text: #333;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+            background-color: white;
+        }
+
+        header {
+            background: #fff;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--dark);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .cta-button {
+            background: var(--dark);
+            color: #fff;
+            padding: 12px 25px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        .cta-button:hover {
+            background: var(--gold);
+        }
+
+        .hero {
+            padding: 100px 5%;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('your-best-finished-room-image.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            font-weight: 300;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .technical-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .card {
+            border: 1px solid #eee;
+            padding: 30px;
+            transition: 0.3s;
+        }
+
+        .card h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--gold);
+            margin-top: 0;
+        }
+
+        .badge-box {
+            background: var(--light);
+            padding: 40px;
+            text-align: center;
+            border-left: 5px solid var(--gold);
+        }
+
+        .certification-text {
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 10px;
+        }
+
+        .footer {
+            background: var(--dark);
+            color: #ccc;
+            padding: 50px 10%;
+            text-align: center;
+        }
+
+        .whatsapp-link {
+            color: var(--gold);
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            section { padding: 50px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Southport Plastering</div>
+        <a href="https://wa.me/447596120636" class="cta-button">BOOK CONSULTATION</a>
+    </header>
+
+    <section class="hero">
+        <h1>Pristine Plastering & Thermal Upgrades</h1>
+        <p>Bespoke property preservation for Southport’s period homes. Certified specialists delivering a service second to none.</p>
+        <a href="https://wa.me/447596120636" class="cta-button" style="background: var(--gold);">GET A BESPOKE QUOTE</a>
+    </section>
+
+    <section>
+        <div class="technical-grid">
+            <div class="card">
+                <h3>Technical Authority</h3>
+                <p>We solve the root cause of damp and heat loss in Victorian properties. [span_0](start_span)From remedial stripping back to brick to precision structural re-boarding[span_0](end_span).</p>
+            </div>
+            <div class="card">
+                <h3>The Pristine Protocol</h3>
+                <p>M-Class HEPA dust extraction and full site shielding as standard. We treat your home with hospital-grade cleanliness.</p>
+            </div>
+            <div class="card">
+                <h3>Shadow-Free Finish</h3>
+                <p>Walls and ceilings precision-leveled for modern architectural lighting. Mirror-smooth results without imperfections.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="badge-box">
+        <p class="certification-text">CERTIFIED SWIP APPROVED IWI INSTALLER</p>
+        <p>Training Ref: <strong>IWI/P-2025/XBW2C</strong></p>
+        <p>Specializing in Site Preparation, Vapour Control Layers, and Thermal Comfort.</p>
+    </section>
+
+    <section id="about" style="background: var(--light);">
+        <h2 style="font-family: 'Playfair Display', serif; text-align:center;">The Standard of Excellence</h2>
+        <p style="max-width: 800px; margin: 0 auto; text-align: center;">
+            With over 11 years of experience, Liam Dawson has built a reputation for person-centered service. We don't just plaster; we provide technical advice and transparent communication from the "Tap Test" through to the final vacuuming.
+        </p>
+    </section>
+
+    <div class="footer">
+        <p>Southport Plastering | Serving Birkdale, Hillside & Churchtown</p>
+        <p>Mon - Fri: 8:00am - 5:00pm</p>
+        <p><a href="tel:07596120636" class="whatsapp-link">07596120636</a></p>
+        <p style="font-size: 0.8rem; margin-top: 20px;">© 2026 Southport Plastering. Bespoke quotes tailored to your needs.</p>
+    </div>
+
+</body>
+</html>
